@@ -1,58 +1,100 @@
-# Intelligent Multi-Class Intrusion Detection in WSN and UAV Networks
+# WSN and UAV Multi-Class Intrusion Detection
 
-## Overview
+Source code and selected supplementary outputs accompanying the study:
 
-This repository accompanies the research study entitled:
+**Intelligent Multi-Class Intrusion Detection in Wireless Sensor and UAV Networks Using Learning-Based Techniques**
 
-"Intelligent Multi-Class Intrusion Detection in Wireless Sensor and UAV Networks Using Learning-Based Techniques"
+This repository provides the experimental scripts for the eight-classifier evaluation on WSN-DS and UAVIDS-2025, reviewer-requested feature-ablation and dataset-cleaning checks, the overlap-aware paired-bootstrap analysis, and the edge-device execution/logging utilities.
 
-The study presents a comparative evaluation of eight machine learning and deep learning classifiers for multi-class intrusion detection using two network-specific datasets.
+## Repository contents
+
+- `run_stage2.py` — Random Forest and XGBoost experiments.
+- `run_stage2_classical.py` — Decision Tree, Linear SVM, and Logistic Regression experiments.
+- `run_stage3_deep.py` — MLP, CNN1D, and feature-token Transformer experiments.
+- `run_stage4_loss_compare.py` — optional loss-function comparison experiment.
+- `run_reviewer_ablation.py` — feature-ablation experiments requested during review.
+- `audit_dataset_cleaning.py` — dataset cleaning and feature-count audit.
+- `n4_paired_bootstrap.py` — overlap-aware paired-bootstrap analysis using seed-specific predictions/model outputs.
+- `edge_device/` — device-side dataset loader, model definitions, power-monitor interface, and experiment logger.
+- `supplementary/` — selected confusion-matrix, per-seed metric, bootstrap-interval, and feature-ablation outputs.
 
 ## Datasets
 
-- WSN-DS: Wireless Sensor Network intrusion detection dataset.
-- UAVIDS-2025: Unmanned Aerial Vehicle network intrusion detection dataset.
+The dataset files are not redistributed in this repository. Obtain WSN-DS and UAVIDS-2025 from their original public sources cited in the manuscript. Keep local copies outside version control and provide their paths to the scripts.
 
-## Evaluated Classifiers
+Expected filenames for the main experiments are `WSN-DS.csv` and `UAVIDS-2025.csv`.
 
-1. Random Forest
-2. XGBoost
-3. Decision Tree
-4. Logistic Regression
-5. Linear Support Vector Machine
-6. Multilayer Perceptron (MLP)
-7. One-Dimensional Convolutional Neural Network (CNN1D)
-8. Feature-Token Transformer
+## Environment
 
-## Experimental Methodology
+The pinned Python dependencies are listed in `requirements.txt`. A Python 3.11 environment is recommended for compatibility with the listed package versions.
 
-The experiments use:
+Create and activate an environment, then install dependencies:
 
-- Stratified training, validation, and test split (70:15:15).
-- Five random seeds: 17, 29, 43, 71, and 101.
-- Training-based preprocessing and class weighting.
-- Accuracy, Precision, Recall, F1-score, and Macro-F1.
-- Overlap-aware stratified paired bootstrap with 5,000 replicates.
+```bash
+python -m venv .venv
+# Windows:
+.venv\Scripts\activate
+# Linux/macOS:
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
 
-## Edge-Device Evaluation
+## Main classification experiments
 
-The computational evaluation considers two physical platforms:
+Run the three main training stages from the repository root:
 
-- Raspberry Pi 5 Model B.
-- HP 250 G8 laptop.
+```bash
+python run_stage2.py --wsn WSN-DS.csv --uav UAVIDS-2025.csv --out results_stage2
+python run_stage2_classical.py --wsn WSN-DS.csv --uav UAVIDS-2025.csv --out results_stage2_classical
+python run_stage3_deep.py --wsn WSN-DS.csv --uav UAVIDS-2025.csv --out results_stage3_full
+```
 
-The evaluated aspects include inference latency, end-to-end latency, throughput, memory usage, CPU utilization, and networked request-response performance.
+The scripts use the five seeds specified in the study by default. Output directories are created locally and are excluded from Git by `.gitignore`.
 
-Energy measurements are excluded from the reported results because the available measurement records were insufficient for reliable verification.
+## Review-related checks and statistical analysis
 
-## Repository Contents
+Dataset cleaning audit:
 
-The repository will contain the verified source code, experimental scripts, configuration files, and supplementary materials required to support reproducibility.
+```bash
+python audit_dataset_cleaning.py
+```
 
-## Reproducibility
+Feature-ablation experiments (expects both dataset CSVs in the repository root):
 
-Detailed instructions for the software environment, dataset preparation, model training, evaluation, and edge-device experiments will be provided with the corresponding scripts.
+```bash
+python run_reviewer_ablation.py
+```
 
-## License
+Overlap-aware paired-bootstrap analysis:
 
-License information will be specified after the repository contents are finalized.
+```bash
+python n4_paired_bootstrap.py --wsn WSN-DS.csv --uav UAVIDS-2025.csv
+```
+
+The bootstrap script expects the seed-specific model outputs or cached predictions generated by the corresponding experiments. See the script header for the expected directory structure.
+
+The optional loss-function comparison can be run separately:
+
+```bash
+python run_stage4_loss_compare.py --wsn WSN-DS.csv --uav UAVIDS-2025.csv --out results_stage4_loss
+```
+
+## Edge-device scripts
+
+The `edge_device/` directory contains the device-side logging script and its supporting modules. Place local dataset copies under `edge_device/data/`, then run the script from inside `edge_device/` on the relevant device:
+
+```bash
+cd edge_device
+# Windows / HP 250 G8:
+set DEVICE_NAME=HP250G8
+python generate_device_logs.py
+
+# Linux / Raspberry Pi 5 (use this command instead on the Pi):
+DEVICE_NAME=Pi5 python generate_device_logs.py
+```
+
+The script writes its run logs beneath `edge_device/results/logs/`. The measurements require the relevant hardware and platform-specific monitoring support. These scripts include power-monitoring code for experimental diagnostics; **energy-consumption values are not reported in the revised manuscript** because the available measurement records were insufficient for reliable verification. Do not treat any energy output from these utilities as a result reported in the paper.
+
+## Scope and reproducibility note
+
+This repository snapshot contains source code and selected derived supplementary outputs. It does not include the original datasets, trained model checkpoints, raw per-run edge-device JSON logs, local virtual environments, or intermediate result folders. Those files must not be inferred from the included summary tables. The code is provided to document the experimental workflow and support independent reproduction using the cited datasets and compatible hardware/software environments.

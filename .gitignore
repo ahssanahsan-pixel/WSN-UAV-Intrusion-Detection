@@ -1,0 +1,23 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local datasets (obtain separately; do not commit raw datasets)
+WSN-DS.csv
+UAVIDS-2025.csv
+edge_device/data/
+
+# Generated results and local model artifacts
+results*/
+N4_bootstrap/
+results_reviewer_ablation/
+edge_device/results/
+edge_device/models_saved/
+models_saved/
+*.joblib
+*.pt
+*.pkl
+*.log

@@ -1,0 +1,17 @@
+﻿dataset,variant,model_std,seeds,Full_Accuracy_mean_SD_pct,Ablation_Accuracy_mean_SD_pct,Accuracy_change_pp,Full_MacroF1_mean_SD_pct,Ablation_MacroF1_mean_SD_pct,MacroF1_change_pp
+UAVIDS-2025,without_ports,Random Forest,5,95.24 ± 0.08,95.27 ± 0.07,+0.034,95.50 ± 0.08,95.53 ± 0.07,+0.031
+UAVIDS-2025,without_ports,XGBoost,5,95.51 ± 0.17,95.48 ± 0.17,-0.031,95.76 ± 0.17,95.73 ± 0.16,-0.030
+UAVIDS-2025,without_ports,Decision Tree,5,93.78 ± 0.22,93.85 ± 0.22,+0.067,94.08 ± 0.21,94.15 ± 0.22,+0.063
+UAVIDS-2025,without_ports,Transformer,5,93.77 ± 0.10,93.76 ± 0.18,-0.017,93.94 ± 0.10,93.92 ± 0.19,-0.020
+UAVIDS-2025,without_ports,MLP,5,92.81 ± 0.77,93.08 ± 0.27,+0.270,92.97 ± 0.80,93.24 ± 0.28,+0.269
+UAVIDS-2025,without_ports,CNN1D,5,91.61 ± 0.24,91.70 ± 0.20,+0.087,91.69 ± 0.28,91.79 ± 0.22,+0.099
+UAVIDS-2025,without_ports,Linear SVM,5,80.83 ± 0.27,80.82 ± 0.28,-0.011,80.95 ± 0.29,80.95 ± 0.30,-0.001
+UAVIDS-2025,without_ports,Logistic Regression,5,81.67 ± 0.25,81.88 ± 0.21,+0.210,81.93 ± 0.26,82.14 ± 0.22,+0.212
+WSN-DS,without_Time,Random Forest,5,99.67 ± 0.02,99.57 ± 0.03,-0.095,97.83 ± 0.20,97.23 ± 0.22,-0.604
+WSN-DS,without_Time,XGBoost,5,99.51 ± 0.02,99.37 ± 0.02,-0.141,97.02 ± 0.17,96.26 ± 0.18,-0.760
+WSN-DS,without_Time,Decision Tree,5,99.44 ± 0.03,99.34 ± 0.06,-0.102,96.51 ± 0.18,95.74 ± 0.30,-0.769
+WSN-DS,without_Time,Transformer,5,99.40 ± 0.04,99.38 ± 0.04,-0.016,96.44 ± 0.24,96.38 ± 0.21,-0.063
+WSN-DS,without_Time,MLP,5,99.09 ± 0.37,99.30 ± 0.10,+0.217,94.43 ± 2.23,95.80 ± 0.57,+1.370
+WSN-DS,without_Time,CNN1D,5,99.14 ± 0.06,99.09 ± 0.22,-0.054,95.45 ± 0.22,95.18 ± 1.04,-0.271
+WSN-DS,without_Time,Linear SVM,5,96.05 ± 0.03,96.00 ± 0.03,-0.052,83.52 ± 0.23,83.64 ± 0.27,+0.119
+WSN-DS,without_Time,Logistic Regression,5,95.89 ± 0.04,95.92 ± 0.03,+0.036,83.26 ± 0.25,83.61 ± 0.29,+0.351

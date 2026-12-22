@@ -1,0 +1,57 @@
+dataset,model_1,model_2,mean_difference_pp,adjusted_ci_lower_pp,adjusted_ci_upper_pp,ci_result,bootstrap_replicates,n_seeds
+WSN-DS,Random Forest,XGBoost,0.813115,0.583872,1.035329,Excludes zero,5000,5
+WSN-DS,Random Forest,Logistic Regression,14.572452,14.085577,15.104504,Excludes zero,5000,5
+WSN-DS,Random Forest,Decision Tree,1.321610,1.058033,1.592111,Excludes zero,5000,5
+WSN-DS,Random Forest,Linear SVM,14.308753,13.804944,14.855968,Excludes zero,5000,5
+WSN-DS,Random Forest,MLP,3.403815,3.083623,3.739535,Excludes zero,5000,5
+WSN-DS,Random Forest,CNN1D,2.384626,2.086286,2.694232,Excludes zero,5000,5
+WSN-DS,Random Forest,Transformer,1.391202,1.125735,1.656934,Excludes zero,5000,5
+WSN-DS,XGBoost,Logistic Regression,13.759336,13.303572,14.281631,Excludes zero,5000,5
+WSN-DS,XGBoost,Decision Tree,0.508494,0.196891,0.812988,Excludes zero,5000,5
+WSN-DS,XGBoost,Linear SVM,13.495638,13.020326,14.005273,Excludes zero,5000,5
+WSN-DS,XGBoost,MLP,2.590700,2.292733,2.907806,Excludes zero,5000,5
+WSN-DS,XGBoost,CNN1D,1.571511,1.299627,1.872877,Excludes zero,5000,5
+WSN-DS,XGBoost,Transformer,0.578086,0.327483,0.832513,Excludes zero,5000,5
+WSN-DS,Logistic Regression,Decision Tree,-13.250842,-13.779160,-12.686689,Excludes zero,5000,5
+WSN-DS,Logistic Regression,Linear SVM,-0.263698,-0.449966,-0.085008,Excludes zero,5000,5
+WSN-DS,Logistic Regression,MLP,-11.168637,-11.655850,-10.718076,Excludes zero,5000,5
+WSN-DS,Logistic Regression,CNN1D,-12.187825,-12.665905,-11.734021,Excludes zero,5000,5
+WSN-DS,Logistic Regression,Transformer,-13.181250,-13.702329,-12.727819,Excludes zero,5000,5
+WSN-DS,Decision Tree,Linear SVM,12.987144,12.434598,13.554965,Excludes zero,5000,5
+WSN-DS,Decision Tree,MLP,2.082205,1.681969,2.522457,Excludes zero,5000,5
+WSN-DS,Decision Tree,CNN1D,1.063017,0.700272,1.478770,Excludes zero,5000,5
+WSN-DS,Decision Tree,Transformer,0.069592,-0.299513,0.442961,Includes zero,5000,5
+WSN-DS,Linear SVM,MLP,-10.904938,-11.371973,-10.448263,Excludes zero,5000,5
+WSN-DS,Linear SVM,CNN1D,-11.924127,-12.393501,-11.445377,Excludes zero,5000,5
+WSN-DS,Linear SVM,Transformer,-12.917552,-13.425179,-12.436135,Excludes zero,5000,5
+WSN-DS,MLP,CNN1D,-1.019189,-1.271772,-0.780118,Excludes zero,5000,5
+WSN-DS,MLP,Transformer,-2.012613,-2.264868,-1.771819,Excludes zero,5000,5
+WSN-DS,CNN1D,Transformer,-0.993425,-1.189697,-0.807800,Excludes zero,5000,5
+UAVIDS-2025,Random Forest,XGBoost,-0.257372,-0.412695,-0.111363,Excludes zero,5000,5
+UAVIDS-2025,Random Forest,Logistic Regression,13.572164,13.091291,14.063237,Excludes zero,5000,5
+UAVIDS-2025,Random Forest,Decision Tree,1.416203,1.200541,1.619919,Excludes zero,5000,5
+UAVIDS-2025,Random Forest,Linear SVM,14.550549,14.046516,15.070040,Excludes zero,5000,5
+UAVIDS-2025,Random Forest,MLP,2.529450,2.259650,2.778184,Excludes zero,5000,5
+UAVIDS-2025,Random Forest,CNN1D,3.806533,3.516828,4.110556,Excludes zero,5000,5
+UAVIDS-2025,Random Forest,Transformer,1.558555,1.312112,1.802591,Excludes zero,5000,5
+UAVIDS-2025,XGBoost,Logistic Regression,13.829536,13.331629,14.293111,Excludes zero,5000,5
+UAVIDS-2025,XGBoost,Decision Tree,1.673575,1.443810,1.883934,Excludes zero,5000,5
+UAVIDS-2025,XGBoost,Linear SVM,14.807921,14.316484,15.290855,Excludes zero,5000,5
+UAVIDS-2025,XGBoost,MLP,2.786822,2.529778,3.027057,Excludes zero,5000,5
+UAVIDS-2025,XGBoost,CNN1D,4.063905,3.786803,4.365423,Excludes zero,5000,5
+UAVIDS-2025,XGBoost,Transformer,1.815927,1.582739,2.042841,Excludes zero,5000,5
+UAVIDS-2025,Logistic Regression,Decision Tree,-12.155961,-12.647306,-11.648209,Excludes zero,5000,5
+UAVIDS-2025,Logistic Regression,Linear SVM,0.978385,0.647997,1.306710,Excludes zero,5000,5
+UAVIDS-2025,Logistic Regression,MLP,-11.042714,-11.500639,-10.596643,Excludes zero,5000,5
+UAVIDS-2025,Logistic Regression,CNN1D,-9.765631,-10.224254,-9.298370,Excludes zero,5000,5
+UAVIDS-2025,Logistic Regression,Transformer,-12.013609,-12.498667,-11.573846,Excludes zero,5000,5
+UAVIDS-2025,Decision Tree,Linear SVM,13.134346,12.623322,13.661240,Excludes zero,5000,5
+UAVIDS-2025,Decision Tree,MLP,1.113247,0.814654,1.403887,Excludes zero,5000,5
+UAVIDS-2025,Decision Tree,CNN1D,2.390330,2.067177,2.713140,Excludes zero,5000,5
+UAVIDS-2025,Decision Tree,Transformer,0.142352,-0.124428,0.410933,Includes zero,5000,5
+UAVIDS-2025,Linear SVM,MLP,-12.021099,-12.529918,-11.545981,Excludes zero,5000,5
+UAVIDS-2025,Linear SVM,CNN1D,-10.744016,-11.223400,-10.262279,Excludes zero,5000,5
+UAVIDS-2025,Linear SVM,Transformer,-12.991994,-13.495188,-12.514023,Excludes zero,5000,5
+UAVIDS-2025,MLP,CNN1D,1.277082,1.065463,1.507871,Excludes zero,5000,5
+UAVIDS-2025,MLP,Transformer,-0.970895,-1.174931,-0.781607,Excludes zero,5000,5
+UAVIDS-2025,CNN1D,Transformer,-2.247978,-2.497586,-1.992676,Excludes zero,5000,5

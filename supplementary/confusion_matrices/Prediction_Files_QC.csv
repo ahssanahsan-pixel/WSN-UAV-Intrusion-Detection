@@ -1,0 +1,81 @@
+﻿Dataset,Model,Seed,File,N_Records,Status
+WSN-DS,XGBoost,17,predictions/WSN-DS_XGBoost_seed17_predictions.csv,54858,PASS
+WSN-DS,XGBoost,29,predictions/WSN-DS_XGBoost_seed29_predictions.csv,54858,PASS
+WSN-DS,XGBoost,43,predictions/WSN-DS_XGBoost_seed43_predictions.csv,54858,PASS
+WSN-DS,XGBoost,71,predictions/WSN-DS_XGBoost_seed71_predictions.csv,54858,PASS
+WSN-DS,XGBoost,101,predictions/WSN-DS_XGBoost_seed101_predictions.csv,54858,PASS
+WSN-DS,Decision Tree,17,predictions/WSN-DS_DecisionTree_seed17_predictions.csv,54858,PASS
+WSN-DS,Decision Tree,29,predictions/WSN-DS_DecisionTree_seed29_predictions.csv,54858,PASS
+WSN-DS,Decision Tree,43,predictions/WSN-DS_DecisionTree_seed43_predictions.csv,54858,PASS
+WSN-DS,Decision Tree,71,predictions/WSN-DS_DecisionTree_seed71_predictions.csv,54858,PASS
+WSN-DS,Decision Tree,101,predictions/WSN-DS_DecisionTree_seed101_predictions.csv,54858,PASS
+WSN-DS,Transformer,17,predictions/WSN-DS_Transformer_seed17_predictions.csv,54858,PASS
+WSN-DS,Transformer,29,predictions/WSN-DS_Transformer_seed29_predictions.csv,54858,PASS
+WSN-DS,Transformer,43,predictions/WSN-DS_Transformer_seed43_predictions.csv,54858,PASS
+WSN-DS,Transformer,71,predictions/WSN-DS_Transformer_seed71_predictions.csv,54858,PASS
+WSN-DS,Transformer,101,predictions/WSN-DS_Transformer_seed101_predictions.csv,54858,PASS
+WSN-DS,CNN1D,17,predictions/WSN-DS_CNN1D_seed17_predictions.csv,54858,PASS
+WSN-DS,CNN1D,29,predictions/WSN-DS_CNN1D_seed29_predictions.csv,54858,PASS
+WSN-DS,CNN1D,43,predictions/WSN-DS_CNN1D_seed43_predictions.csv,54858,PASS
+WSN-DS,CNN1D,71,predictions/WSN-DS_CNN1D_seed71_predictions.csv,54858,PASS
+WSN-DS,CNN1D,101,predictions/WSN-DS_CNN1D_seed101_predictions.csv,54858,PASS
+WSN-DS,MLP,17,predictions/WSN-DS_MLP_seed17_predictions.csv,54858,PASS
+WSN-DS,MLP,29,predictions/WSN-DS_MLP_seed29_predictions.csv,54858,PASS
+WSN-DS,MLP,43,predictions/WSN-DS_MLP_seed43_predictions.csv,54858,PASS
+WSN-DS,MLP,71,predictions/WSN-DS_MLP_seed71_predictions.csv,54858,PASS
+WSN-DS,MLP,101,predictions/WSN-DS_MLP_seed101_predictions.csv,54858,PASS
+WSN-DS,Linear SVM,17,predictions/WSN-DS_LinearSVM_seed17_predictions.csv,54858,PASS
+WSN-DS,Linear SVM,29,predictions/WSN-DS_LinearSVM_seed29_predictions.csv,54858,PASS
+WSN-DS,Linear SVM,43,predictions/WSN-DS_LinearSVM_seed43_predictions.csv,54858,PASS
+WSN-DS,Linear SVM,71,predictions/WSN-DS_LinearSVM_seed71_predictions.csv,54858,PASS
+WSN-DS,Linear SVM,101,predictions/WSN-DS_LinearSVM_seed101_predictions.csv,54858,PASS
+WSN-DS,Logistic Regression,17,predictions/WSN-DS_LogisticRegression_seed17_predictions.csv,54858,PASS
+WSN-DS,Logistic Regression,29,predictions/WSN-DS_LogisticRegression_seed29_predictions.csv,54858,PASS
+WSN-DS,Logistic Regression,43,predictions/WSN-DS_LogisticRegression_seed43_predictions.csv,54858,PASS
+WSN-DS,Logistic Regression,71,predictions/WSN-DS_LogisticRegression_seed71_predictions.csv,54858,PASS
+WSN-DS,Logistic Regression,101,predictions/WSN-DS_LogisticRegression_seed101_predictions.csv,54858,PASS
+WSN-DS,Random Forest,17,predictions/WSN-DS_RandomForest_seed17_predictions.csv,54858,PASS
+WSN-DS,Random Forest,29,predictions/WSN-DS_RandomForest_seed29_predictions.csv,54858,PASS
+WSN-DS,Random Forest,43,predictions/WSN-DS_RandomForest_seed43_predictions.csv,54858,PASS
+WSN-DS,Random Forest,71,predictions/WSN-DS_RandomForest_seed71_predictions.csv,54858,PASS
+WSN-DS,Random Forest,101,predictions/WSN-DS_RandomForest_seed101_predictions.csv,54858,PASS
+UAVIDS-2025,XGBoost,17,predictions/UAVIDS-2025_XGBoost_seed17_predictions.csv,18326,PASS
+UAVIDS-2025,XGBoost,29,predictions/UAVIDS-2025_XGBoost_seed29_predictions.csv,18326,PASS
+UAVIDS-2025,XGBoost,43,predictions/UAVIDS-2025_XGBoost_seed43_predictions.csv,18326,PASS
+UAVIDS-2025,XGBoost,71,predictions/UAVIDS-2025_XGBoost_seed71_predictions.csv,18326,PASS
+UAVIDS-2025,XGBoost,101,predictions/UAVIDS-2025_XGBoost_seed101_predictions.csv,18326,PASS
+UAVIDS-2025,Decision Tree,17,predictions/UAVIDS-2025_DecisionTree_seed17_predictions.csv,18326,PASS
+UAVIDS-2025,Decision Tree,29,predictions/UAVIDS-2025_DecisionTree_seed29_predictions.csv,18326,PASS
+UAVIDS-2025,Decision Tree,43,predictions/UAVIDS-2025_DecisionTree_seed43_predictions.csv,18326,PASS
+UAVIDS-2025,Decision Tree,71,predictions/UAVIDS-2025_DecisionTree_seed71_predictions.csv,18326,PASS
+UAVIDS-2025,Decision Tree,101,predictions/UAVIDS-2025_DecisionTree_seed101_predictions.csv,18326,PASS
+UAVIDS-2025,Transformer,17,predictions/UAVIDS-2025_Transformer_seed17_predictions.csv,18326,PASS
+UAVIDS-2025,Transformer,29,predictions/UAVIDS-2025_Transformer_seed29_predictions.csv,18326,PASS
+UAVIDS-2025,Transformer,43,predictions/UAVIDS-2025_Transformer_seed43_predictions.csv,18326,PASS
+UAVIDS-2025,Transformer,71,predictions/UAVIDS-2025_Transformer_seed71_predictions.csv,18326,PASS
+UAVIDS-2025,Transformer,101,predictions/UAVIDS-2025_Transformer_seed101_predictions.csv,18326,PASS
+UAVIDS-2025,CNN1D,17,predictions/UAVIDS-2025_CNN1D_seed17_predictions.csv,18326,PASS
+UAVIDS-2025,CNN1D,29,predictions/UAVIDS-2025_CNN1D_seed29_predictions.csv,18326,PASS
+UAVIDS-2025,CNN1D,43,predictions/UAVIDS-2025_CNN1D_seed43_predictions.csv,18326,PASS
+UAVIDS-2025,CNN1D,71,predictions/UAVIDS-2025_CNN1D_seed71_predictions.csv,18326,PASS
+UAVIDS-2025,CNN1D,101,predictions/UAVIDS-2025_CNN1D_seed101_predictions.csv,18326,PASS
+UAVIDS-2025,MLP,17,predictions/UAVIDS-2025_MLP_seed17_predictions.csv,18326,PASS
+UAVIDS-2025,MLP,29,predictions/UAVIDS-2025_MLP_seed29_predictions.csv,18326,PASS
+UAVIDS-2025,MLP,43,predictions/UAVIDS-2025_MLP_seed43_predictions.csv,18326,PASS
+UAVIDS-2025,MLP,71,predictions/UAVIDS-2025_MLP_seed71_predictions.csv,18326,PASS
+UAVIDS-2025,MLP,101,predictions/UAVIDS-2025_MLP_seed101_predictions.csv,18326,PASS
+UAVIDS-2025,Linear SVM,17,predictions/UAVIDS-2025_LinearSVM_seed17_predictions.csv,18326,PASS
+UAVIDS-2025,Linear SVM,29,predictions/UAVIDS-2025_LinearSVM_seed29_predictions.csv,18326,PASS
+UAVIDS-2025,Linear SVM,43,predictions/UAVIDS-2025_LinearSVM_seed43_predictions.csv,18326,PASS
+UAVIDS-2025,Linear SVM,71,predictions/UAVIDS-2025_LinearSVM_seed71_predictions.csv,18326,PASS
+UAVIDS-2025,Linear SVM,101,predictions/UAVIDS-2025_LinearSVM_seed101_predictions.csv,18326,PASS
+UAVIDS-2025,Logistic Regression,17,predictions/UAVIDS-2025_LogisticRegression_seed17_predictions.csv,18326,PASS
+UAVIDS-2025,Logistic Regression,29,predictions/UAVIDS-2025_LogisticRegression_seed29_predictions.csv,18326,PASS
+UAVIDS-2025,Logistic Regression,43,predictions/UAVIDS-2025_LogisticRegression_seed43_predictions.csv,18326,PASS
+UAVIDS-2025,Logistic Regression,71,predictions/UAVIDS-2025_LogisticRegression_seed71_predictions.csv,18326,PASS
+UAVIDS-2025,Logistic Regression,101,predictions/UAVIDS-2025_LogisticRegression_seed101_predictions.csv,18326,PASS
+UAVIDS-2025,Random Forest,17,predictions/UAVIDS-2025_RandomForest_seed17_predictions.csv,18326,PASS
+UAVIDS-2025,Random Forest,29,predictions/UAVIDS-2025_RandomForest_seed29_predictions.csv,18326,PASS
+UAVIDS-2025,Random Forest,43,predictions/UAVIDS-2025_RandomForest_seed43_predictions.csv,18326,PASS
+UAVIDS-2025,Random Forest,71,predictions/UAVIDS-2025_RandomForest_seed71_predictions.csv,18326,PASS
+UAVIDS-2025,Random Forest,101,predictions/UAVIDS-2025_RandomForest_seed101_predictions.csv,18326,PASS
